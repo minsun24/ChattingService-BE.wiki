@@ -48,7 +48,80 @@ ErrorCode 형식을 인터페이스로 분리하고
 도메인별로 ErrorCode  를 구현한 이넘 만드는 방식으로 리팩토링
 
 
-### ErrorCode 인터페이스 정의
+## ErrorCode 인터페이스 정의
+```
+package com.example.chatserver.common.exception;
+
+import org.springframework.http.HttpStatus;
+
+public interface ErrorCode {
+    String getCode();
+    String getMessage();
+    HttpStatus getHttpStatus();
+}
+
+```
+
+
+## 도메인별 예외 Enum
+
+### CommonErrorCode
+```
+package com.example.chatserver.common.exception;
+import lombok.Getter;
+import org.springframework.http.HttpStatus;
+
+@Getter
+public enum CommonErrorCode implements ErrorCode{
+    INTERNAL_SERVER_ERROR("COMMON_500", "서버 내부 오류가 발생했습니다.", HttpStatus.INTERNAL_SERVER_ERROR),
+    BAD_REQUEST("COMMON_400", "잘못된 요청입니다.", HttpStatus.BAD_REQUEST),
+    UNAUTHORIZED("COMMON_401", "인증이 필요합니다.", HttpStatus.UNAUTHORIZED),
+    FORBIDDEN("COMMON_403", "접근 권한이 없습니다.", HttpStatus.FORBIDDEN),
+    NOT_FOUND("COMMON_404", "요청한 리소스를 찾을 수 없습니다.", HttpStatus.NOT_FOUND),
+    VALIDATION_ERROR("COMMON_400", "유효성 검사에 실패하였습니다.", HttpStatus.BAD_REQUEST)
+    ;
+
+    private final String code;
+    private final String message;
+    private final HttpStatus httpStatus;
+
+    CommonErrorCode(String code, String message, HttpStatus httpStatus) {
+        this.code = code;
+        this.message = message;
+        this.httpStatus = httpStatus;
+    }
+}
+
+```
+
+### AuthErrorCode
+```
+package com.example.chatserver.common.exception;
+
+import lombok.Getter;
+import org.springframework.http.HttpStatus;
+
+@Getter
+public enum AuthErrorCode implements ErrorCode{
+    UNAUTHORIZED("AUTH_401", "인증이 필요합니다.", HttpStatus.UNAUTHORIZED),
+    FORBIDDEN("AUTH_403", "접근 권한이 없습니다.", HttpStatus.FORBIDDEN),
+    INVALID_TOKEN("AUTH_401_01", "유효하지 않은 토큰입니다.", HttpStatus.UNAUTHORIZED)
+    ;
+
+    private final String code;
+    private final String message;
+    private final HttpStatus httpStatus;
+
+    AuthErrorCode(String code, String message, HttpStatus httpStatus) {
+        this.code = code;
+        this.message = message;
+        this.httpStatus = httpStatus;
+    }
+}
+
+```
+
+
 
 
 
