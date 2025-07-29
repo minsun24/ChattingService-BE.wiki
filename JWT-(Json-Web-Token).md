@@ -20,3 +20,9 @@
     => HEADER, PAYLOAD, SIGNATURE 를 한꺼번에 인코딩(복호화 가능) => JWT Token
 
     디코딩하여 HEADER, PAYLOAD 는 확인 가능
+
+
+
+
+## JWT 토큰을 디코딩한 결과
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9084645a-df14-4c26-b8bc-01acd1cd9e35" />
