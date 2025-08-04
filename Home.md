@@ -1,1 +1,9 @@
-Welcome to the ChattingService wiki!
+### 프로젝트 소개
+> 
+
+<br> 
+
+### 개발 과정 기록 
+- [0. 🐱My Local Diary](./0.-My-Local-Diary)
+- [1. 🧠 기획 의도](./1.-기획-의도)
+- [2. 🚀 서비스 주요 기능](./2.-서비스-주요-기능)
