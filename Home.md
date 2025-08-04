@@ -4,6 +4,16 @@
 <br> 
 
 ### 개발 과정 기록 
-- [0. 🐱My Local Diary](https://github.com/minsun24/ChattingService-BE/wiki/00.-Spring:-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC-%E2%80%90-Global-Exception-Handler(Controller-Advice))
-- [1. 🧠 기획 의도](./1.-기획-의도)
-- [2. 🚀 서비스 주요 기능](./2.-서비스-주요-기능)
+- [0. 예외처](https://github.com/minsun24/ChattingService-BE/wiki/00.-Spring:-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC-%E2%80%90-Global-Exception-Handler(Controller-Advice))
+- [1. Spring Security](https://github.com/minsun24/ChattingService-BE/wiki/01.-Spring-Security)
+- [2. JWT](https://github.com/minsun24/ChattingService-BE/wiki/JWT-(Json-Web-Token))
+- [3. RESTful API](https://github.com/minsun24/ChattingService-BE/wiki/RESTful-API-%EB%84%A4%EC%9D%B4%EB%B0%8D%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
+
+<br> 
+
+### 문서화
+ERD 모델링
+DDL
+
+API 명세서
+화면 설계서
